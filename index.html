@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lapor Konten Creator 12.12</title>
-<meta name="claude:search" content="Halaman untuk creator campaign batch 12.12: pilih nama sendiri, lalu lihat daftar produk paket dengan link Shopee yang bisa disalin atau dibuka. Tampilan ceria warna wine dan biru muda, ramah di HP. Mirip form laporan konten atau portal KOL.">
+<title>Library Link &amp; Lapor Konten</title>
+<meta name="claude:search" content="Halaman untuk creator campaign Unilever: pilih nama sendiri, lalu lihat daftar produk paket dengan link Shopee yang bisa disalin atau dibuka. Tampilan ceria warna wine dan biru muda, ramah di HP. Mirip form laporan konten atau portal KOL.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@900&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -19,7 +19,7 @@ button{cursor:pointer}
 .wrap{max-width:720px;margin:0 auto;padding:0 16px}
 header{background:var(--mar);color:#fff;padding:26px 0 30px;position:relative}
 header .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center}
-header h1{color:#fff;font-size:clamp(26px,6vw,36px)}
+header h1{color:#fff;font-size:clamp(17px,5vw,34px);white-space:nowrap}
 header p{margin:8px 0 0;opacity:.92;font-size:15px}
 header svg{width:96px;height:auto}
 .wave{height:14px;background:radial-gradient(circle at 11px 0,var(--mar) 11px,transparent 11.5px) 0 0/22px 14px repeat-x}
@@ -72,8 +72,9 @@ th,td{text-align:left;padding:8px 6px;border-top:1px solid var(--line);vertical-
 th{font-weight:500;color:var(--mute);font-size:13px;border-top:0}
 td button{border:0;background:none;color:var(--ink);font-weight:600;padding:0;text-align:left;text-decoration:underline;text-underline-offset:3px}
 .toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:9;padding:10px 18px;border-radius:99px;background:var(--ink);color:#fff;font-size:14px;max-width:calc(100% - 24px)}
-@media(max-width:560px){header svg{width:72px}.slot{grid-template-columns:1fr 1fr auto}.slot input[type=url]{grid-column:1/-1;grid-row:2}.prods li{grid-template-columns:1fr auto auto}}
+@media(max-width:560px){header svg{width:56px}.slot{grid-template-columns:1fr 1fr auto}.slot input[type=url]{grid-column:1/-1;grid-row:2}.prods li{grid-template-columns:1fr auto auto}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media(max-width:420px){header svg{display:none}header .wrap{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -82,7 +83,7 @@ td button{border:0;background:none;color:var(--ink);font-weight:600;padding:0;te
 <header>
  <div class="wrap">
   <div>
-   <h1>Lapor konten 12.12</h1>
+   <h1>Library Link &amp; Lapor Konten</h1>
    <p>Unilever × Shopee. Ambil link produk kamu, lalu isi bukti tayang lewat tombol di bawah.</p>
   </div>
   <svg viewBox="0 0 100 120" role="img" aria-label="Ilustrasi ponsel sedang live">
@@ -147,7 +148,7 @@ function renderWho(){const q=$("#q").value.trim().toLowerCase().replace(/^@/,"")
   $("#who").innerHTML=r.length?r.map(c=>`<button data-id="${esc(c.id)}"><b>${esc(c.n||c.u)}</b><small>@${esc(c.u)} · Paket ${esc(c.paket)} · ${esc(c.sow)}</small></button>`).join(""):'<p class="note">Nama kamu tidak ada? Hubungi tim KOL ya.</p>'}
 function pick(id){const c=meOf(id);if(!c)return;cid=id;try{localStorage.setItem("lk1212",id)}catch(e){}
   $("#pick").hidden=true;$("#mine").hidden=false;$("#meName").textContent=c.n||("@"+c.u);
-  $("#meTags").innerHTML=[`<b class="hot">Batch 12.12</b>`,`<b>@${esc(c.u)}</b>`,`<b>Paket ${esc(c.paket)}</b>`,`<b>${esc(c.sow)}</b>`,c.jadwal?`<b>Jadwal ${esc(c.jadwal)}</b>`:""].join("");
+  $("#meTags").innerHTML=[`<b class="hot">Batch 1</b>`,`<b>@${esc(c.u)}</b>`,`<b>Paket ${esc(c.paket)}</b>`,`<b>${esc(c.sow)}</b>`,c.jadwal?`<b>Jadwal ${esc(c.jadwal)}</b>`:""].join("");
   const it=c.items||[];$("#prodN").textContent=it.length+" produk";
   $("#prods").innerHTML=it.length?it.map((p,i)=>`<li><span>${esc(p.s)}</span><button data-cp="${i}">Salin</button><a href="${esc(p.l)}" target="_blank" rel="noopener">Buka</a></li>`).join(""):'<li><span class="note">Link produk belum ada. Tunggu kabar dari tim ya.</span></li>';
   $("#copyAll").hidden=!it.length;
