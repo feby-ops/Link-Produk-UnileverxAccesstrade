@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lapor Konten Creator 12.12</title>
+<meta name="claude:search" content="Halaman untuk creator campaign batch 12.12: pilih nama sendiri, lalu lihat daftar produk paket dengan link Shopee yang bisa disalin atau dibuka. Tampilan ceria warna wine dan biru muda, ramah di HP. Mirip form laporan konten atau portal KOL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@900&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--soft:#f3f6fb;--ink:#6E1F2B;--text:#3b2a2a;--mute:#6f7886;--line:#e3e9f2;--blue:#c3d7ef;--blueInk:#2f4a6b;--mar:#9B2F3F}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 "Poppins",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Merriweather",Georgia,serif;font-weight:900;color:var(--ink);line-height:1.15;margin:0}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+[hidden]{display:none!important}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+header{background:var(--mar);color:#fff;padding:26px 0 30px;position:relative}
+header .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center}
+header h1{color:#fff;font-size:clamp(26px,6vw,36px)}
+header p{margin:8px 0 0;opacity:.92;font-size:15px}
+header svg{width:96px;height:auto}
+.wave{height:14px;background:radial-gradient(circle at 11px 0,var(--mar) 11px,transparent 11.5px) 0 0/22px 14px repeat-x}
+main .wrap{display:grid;gap:16px;padding-block:18px 60px}
+.card{background:#fff;border:1.5px solid var(--line);border-radius:20px;box-shadow:4px 4px 0 var(--blue);padding:18px}
+.card h2{font-size:18px;display:flex;justify-content:space-between;gap:10px;align-items:baseline;margin-bottom:10px}
+.card h2 span{font:400 13px "Poppins",sans-serif;color:var(--mute)}
+.lead{margin:0 0 10px;color:var(--mute);font-size:14px}
+input[type=search],input[type=url],input[type=date],input[type=text]{width:100%;min-height:46px;padding:8px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;font-size:16px}
+input:focus{border-color:var(--ink);outline:none}
+.who{display:grid;gap:8px;margin-top:10px}
+.who button{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:center;min-height:54px;padding:8px 14px;border:1.5px solid var(--line);border-radius:14px;background:#fff;text-align:left}
+.who button:hover{border-color:var(--ink)}
+.who b{font-weight:600;color:var(--ink)}
+.who small{color:var(--mute);font-size:13px}
+.who em{margin-left:auto;font-style:normal;font-size:12px;padding:2px 10px;border-radius:99px;background:var(--soft);color:var(--blueInk)}
+.who em.ok{background:var(--mar);color:#fff}
+.me{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.me strong{font:900 22px "Merriweather",Georgia,serif;color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;width:100%}
+.tags b{font-weight:500;font-size:13px;padding:3px 12px;border-radius:99px;background:#e4eefa;color:var(--blueInk)}
+.tags b.hot{background:var(--mar);color:#fff}
+.ghost{min-height:40px;padding:6px 14px;border:1.5px solid var(--ink);border-radius:99px;background:#fff;color:var(--ink);font-size:14px;font-weight:500}
+.btn{min-height:46px;padding:8px 20px;border:0;border-radius:99px;background:var(--mar);color:#fff;font-weight:500;box-shadow:3px 3px 0 var(--blue)}
+.btn:disabled{opacity:.5}
+.prods{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.prods li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px;align-items:center;padding:8px 10px;border-radius:12px;background:var(--soft);font-size:14px}
+.prods a,.prods button{min-height:38px;padding:4px 12px;border-radius:99px;font-size:13px;font-weight:500;display:inline-flex;align-items:center;text-decoration:none}
+.prods a{background:var(--mar);color:#fff}
+.prods button{border:1.5px solid var(--ink);background:#fff;color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.slot{display:grid;grid-template-columns:110px 150px minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.slot:first-child{border-top:0}
+.slot select{min-height:46px;padding:6px 10px;border:1.5px solid var(--line);border-radius:12px;background:#fff;font-size:16px}
+.slot .x{width:40px;height:40px;border:0;border-radius:50%;background:none;color:var(--mute);font-size:20px}
+.add{border:1.5px dashed var(--ink);border-radius:99px;background:#fff;color:var(--ink);min-height:40px;padding:4px 16px;font-size:14px;margin-top:8px}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px;margin-top:10px}
+.shot{position:relative;border-radius:12px;overflow:hidden;border:1.5px solid var(--line);background:var(--soft);aspect-ratio:3/4}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.shot button{position:absolute;top:6px;right:6px;width:32px;height:32px;border:0;border-radius:50%;background:#fffffff0;color:var(--ink);font-size:16px}
+.shot a{display:block;height:100%}
+.drop{display:grid;place-items:center;gap:4px;min-height:96px;border:2px dashed var(--blue);border-radius:14px;padding:14px;text-align:center;color:var(--blueInk);font-size:14px;cursor:pointer;background:#f8fbff}
+.drop input{position:absolute;width:1px;height:1px;opacity:0}
+.st{font-size:13px;color:var(--mute);min-height:20px}
+.st.ok{color:#2b6b3f}.st.err{color:var(--mar);font-weight:500}
+.note{font-size:13px;color:var(--mute);margin:0}
+.warn{background:#fff5f6;border:1.5px solid var(--mar);border-radius:14px;padding:12px 14px;font-size:14px;color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px 6px;border-top:1px solid var(--line);vertical-align:top}
+th{font-weight:500;color:var(--mute);font-size:13px;border-top:0}
+td button{border:0;background:none;color:var(--ink);font-weight:600;padding:0;text-align:left;text-decoration:underline;text-underline-offset:3px}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:9;padding:10px 18px;border-radius:99px;background:var(--ink);color:#fff;font-size:14px;max-width:calc(100% - 24px)}
+@media(max-width:560px){header svg{width:72px}.slot{grid-template-columns:1fr 1fr auto}.slot input[type=url]{grid-column:1/-1;grid-row:2}.prods li{grid-template-columns:1fr auto auto}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div>
+   <h1>Lapor konten 12.12</h1>
+   <p>Unilever × Shopee. Ambil link produk kamu, lalu isi bukti tayang lewat tombol di bawah.</p>
+  </div>
+  <svg viewBox="0 0 100 120" role="img" aria-label="Ilustrasi ponsel sedang live">
+   <rect x="22" y="6" width="56" height="104" rx="12" fill="#fff"/>
+   <rect x="28" y="14" width="44" height="86" rx="8" fill="#c3d7ef"/>
+   <circle cx="50" cy="48" r="13" fill="#fff"/>
+   <path d="M33 86c3-12 10-17 17-17s14 5 17 17z" fill="#fff"/>
+   <rect x="31" y="18" width="20" height="9" rx="4.5" fill="#9B2F3F"/>
+   <text x="41" y="25" text-anchor="middle" font-family="Poppins,sans-serif" font-size="6" font-weight="700" fill="#fff">LIVE</text>
+   <path d="M64 80c-3-3-8 1-5 4l5 5 5-5c3-3-2-7-5-4z" fill="#9B2F3F"/>
+   <path d="M88 20l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#fff"/>
+  </svg>
+ </div>
+</header>
+<div class="wave" aria-hidden="true"></div>
+<main><div class="wrap">
+
+ <section class="card" id="pick">
+  <h2>Klik nama kamu untuk melihat link produk dan isi bukti tayang<span id="pickN"></span></h2>
+  
+  <input type="search" id="q" placeholder="Cari nama atau username Shopee" aria-label="Cari nama">
+  <div class="who" id="who"></div>
+ </section>
+
+ <div id="mine" hidden style="display:grid;gap:16px">
+  <section class="card">
+   <div class="me"><strong id="meName"></strong><button class="ghost" id="change" style="margin-left:auto">Bukan saya, ganti</button><div class="tags" id="meTags"></div></div>
+  </section>
+
+  <section class="card">
+   <h2>Link produk<span id="prodN"></span></h2>
+   <p class="lead">Pasang link ini di keranjang live / video kamu. Produk tanpa link (sold out) nggak ditampilin.</p>
+   <ul class="prods" id="prods"></ul>
+   <div class="row"><button class="btn" id="copyAll">Salin semua link</button></div>
+  </section>
+
+  <section class="card" id="formBox" hidden>
+   <h2>Bukti tayang</h2>
+   <p class="lead">Isi tanggal produk diterima, link bukti tayang, dan screenshot performa after live di form ini.</p>
+   <a class="btn" id="formBtn" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;text-decoration:none">Isi bukti tayang</a>
+  </section>
+
+ </div>
+
+</div></main>
+<div class="toast" id="toast" hidden></div>
+<script type="application/json" id="rosterData">{"batch":"12.12","campaign":"Unilever","creators":[{"id":"c01","n":"beautyonat","u":"beautyonat","paket":"BW","pkg":["Live BW"],"sow":"Live + Video","jadwal":"12 Des","items":[{"s":"VASELINE GH AGE SPF50 SRM VLC 180ML","l":"https://s.shopee.co.id/8Krtc12GU2"},{"s":"VASELINE GH PROAGE SRM VLTR 200ML","l":"https://s.shopee.co.id/80F3Dadies"},{"s":"TRESEMME AMPOULE SILKPRESS 4X15ML","l":"https://s.shopee.co.id/8po2BAlgaY"},{"s":"TRESEMME SERUM SILKPRESS 38ML","l":"https://s.shopee.co.id/6AnP2ZFfwP"},{"s":"SUNSILK SUPER SERUM GLOSSY BLACK 45ML","l":"https://s.shopee.co.id/3qPUGvLo2B"},{"s":"SUNSILK SHP GLOSSYBLACK POUCH 900ML","l":"https://s.shopee.co.id/40ishrwm7d"},{"s":"GLOW & LOVELY GLASSHYDRA JAR 50G","l":"https://s.shopee.co.id/7fc4mPADAc"},{"s":"GLOW & LOVELY GLASSHYDRA FC 75G","l":"https://s.shopee.co.id/4qHtPDbzDX"},{"s":"GLOW & LOVELY SUN UV DUO SPF50 30G","l":"https://s.shopee.co.id/6VQFS5VS4B"},{"s":"DOVE CREAMBATH BIOTIN AHL KRGSHT 300G","l":"https://s.shopee.co.id/7KzKgbPIwY"},{"s":"DOVE CON BIOTIN AHL KERINGSEHAT 135ML","l":"https://s.shopee.co.id/3B9livKbS7"},{"s":"DOVE BIPHASE BIOTIN AHL SERUM 77ML","l":"https://s.shopee.co.id/AKcy1P91r0"},{"s":"DOVE SHP BIOTIN AHL KRG&SHT PCH 900ML","l":"https://s.shopee.co.id/7AfuUJr277"},{"s":"PONDS UV MIRACLE BRIGHT SPF 50 25G","l":"https://s.shopee.co.id/5LEI4MlWhl"},{"s":"PONDS AGE MIR FC FOAM 100G","l":"https://s.shopee.co.id/9fNHETakAl"}]},{"id":"c02","n":"okka_yella","u":"mizyanah22","paket":"BW","pkg":["Live BW"],"sow":"Live + Video","jadwal":"12 Des","items":[{"s":"VASELINE GH AGE SPF 50 SRM VLC 180ML","l":"https://s.shopee.co.id/8Krtc12GU2"},{"s":"VASELINE GH PROAGE SRM VLTR 200ML","l":"https://s.shopee.co.id/80F3Dadies"},{"s":"VASELINE GLUTA HYA PDRN STM 180ML","l":"https://s.shopee.co.id/907SMkCV5E"},{"s":"TRESEMME AMPOULE SILKPRESS 4X15ML","l":"https://s.shopee.co.id/8po2BAlgaY"},{"s":"TRESEMME SERUM SILKPRESS 38ML","l":"https://s.shopee.co.id/6AnP2ZFfwP"},{"s":"SUNSILK SUPER SERUM GLOSSY BLACK 45ML","l":"https://s.shopee.co.id/3qPUGvLo2B"},{"s":"SUNSILK SHP GLOSSYBLACK POUCH 900ML","l":"https://s.shopee.co.id/40ishrwm7d"},{"s":"GLOW & LOVELY GLASSHYDRA JAR 50G","l":"https://s.shopee.co.id/7fc4mPADAc"},{"s":"GLOW & LOVELY GLASSHYDRA FC 75G","l":"https://s.shopee.co.id/4qHtPDbzDX"},{"s":"GLOW & LOVELY SUN UV DUO SPF50 30G","l":"https://s.shopee.co.id/6VQFS5VS4B"},{"s":"DOVE CRMBTH BIOTIN AHL KRGSHT 300G","l":"https://s.shopee.co.id/7KzKgbPIwY"},{"s":"DOVE CON BIOTIN AHL KERINGSEHAT 135ML","l":"https://s.shopee.co.id/3B9livKbS7"},{"s":"DOVE BIPHASE BIOTIN AHL SERUM 77ML","l":"https://s.shopee.co.id/AKcy1P91r0"},{"s":"DOVE SHP BIOTIN AHL KRG&SHT PCH 900ML","l":"https://s.shopee.co.id/7AfuUJr277"},{"s":"PONDS UV MIRACLE BRIGHT SPF 50 25G","l":"https://s.shopee.co.id/5LEI4MlWhl"},{"s":"PONDS AGE MIR FC FOAM 100G","l":"https://s.shopee.co.id/9fNHETakAl"}]},{"id":"c03","n":"Indah","u":"indahmay612","paket":"BW","pkg":["Live BW"],"sow":"Live + Video","jadwal":"13 Des","items":[{"s":"VASELINE GH AGE SPF 50 SRM VLC 180ML","l":"https://s.shopee.co.id/8Krtc12GU2"},{"s":"VASELINE GH PROAGE SRM VLTR 200ML","l":"https://s.shopee.co.id/80F3Dadies"},{"s":"VASELINE GLUTA HYA PDRN STM 180ML","l":"https://s.shopee.co.id/907SMkCV5E"},{"s":"TRESEMME AMPOULE SILKPRESS 4X15ML","l":"https://s.shopee.co.id/8po2BAlgaY"},{"s":"TRESEMME SERUM SILKPRESS 38ML","l":"https://s.shopee.co.id/6AnP2ZFfwP"},{"s":"SUNSILK SUPER SERUM GLOSSY BLACK 45ML","l":"https://s.shopee.co.id/3qPUGvLo2B"},{"s":"SUNSILK SHP GLOSSYBLACK POUCH 900ML","l":"https://s.shopee.co.id/40ishrwm7d"},{"s":"GLOW & LOVELY GLASSHYDRA JAR 50G","l":"https://s.shopee.co.id/7fc4mPADAc"},{"s":"GLOW & LOVELY GLASSHYDRA FC 75G","l":"https://s.shopee.co.id/4qHtPDbzDX"},{"s":"GLOW & LOVELY SUN UV DUO SPF50 30G","l":"https://s.shopee.co.id/6VQFS5VS4B"},{"s":"DOVE CRMBTH BIOTIN AHL KRGSHT 300G","l":"https://s.shopee.co.id/7KzKgbPIwY"},{"s":"DOVE CON BIOTIN AHL KERINGSEHAT 135ML","l":"https://s.shopee.co.id/3B9livKbS7"},{"s":"DOVE BIPHASE BIOTIN AHL SERUM 77ML","l":"https://s.shopee.co.id/AKcy1P91r0"},{"s":"DOVE SHP BIOTIN AHL KRG&SHT PCH 900ML","l":"https://s.shopee.co.id/7AfuUJr277"},{"s":"PONDS UV MIRACLE BRIGHT SPF 50 25G","l":"https://s.shopee.co.id/5LEI4MlWhl"},{"s":"PONDS AGE MIR FC FOAM 100G","l":"https://s.shopee.co.id/9fNHETakAl"}]},{"id":"c04","n":"Wulan","u":"wulan_asri","paket":"BW","pkg":["Live BW"],"sow":"Live + Video","jadwal":"14 Des","items":[{"s":"VASELINE GH AGE SPF 50 SRM VLC 180ML","l":"https://s.shopee.co.id/8Krtc12GU2"},{"s":"VASELINE GH PROAGE SRM VLTR 200ML","l":"https://s.shopee.co.id/80F3Dadies"},{"s":"VASELINE GLUTA HYA PDRN STM 180ML","l":"https://s.shopee.co.id/907SMkCV5E"},{"s":"TRESEMME AMPOULE SILKPRESS 4X15ML","l":"https://s.shopee.co.id/8po2BAlgaY"},{"s":"TRESEMME SERUM SILKPRESS 38ML","l":"https://s.shopee.co.id/6AnP2ZFfwP"},{"s":"SUNSILK SUPER SERUM GLOSSY BLACK 45ML","l":"https://s.shopee.co.id/3qPUGvLo2B"},{"s":"SUNSILK SHP GLOSSYBLACK POUCH 900ML","l":"https://s.shopee.co.id/40ishrwm7d"},{"s":"GLOW & LOVELY GLASSHYDRA JAR 50G","l":"https://s.shopee.co.id/7fc4mPADAc"},{"s":"GLOW & LOVELY GLASSHYDRA FC 75G","l":"https://s.shopee.co.id/4qHtPDbzDX"},{"s":"GLOW & LOVELY SUN UV DUO SPF50 30G","l":"https://s.shopee.co.id/6VQFS5VS4B"},{"s":"DOVE CRMBTH BIOTIN AHL KRGSHT 300G","l":"https://s.shopee.co.id/7KzKgbPIwY"},{"s":"DOVE CON BIOTIN AHL KERINGSEHAT 135ML","l":"https://s.shopee.co.id/3B9livKbS7"},{"s":"DOVE BIPHASE BIOTIN AHL SERUM 77ML","l":"https://s.shopee.co.id/AKcy1P91r0"},{"s":"DOVE SHP BIOTIN AHL KRG&SHT PCH 900ML","l":"https://s.shopee.co.id/7AfuUJr277"},{"s":"PONDS UV MIRACLE BRIGHT SPF 50 25G","l":"https://s.shopee.co.id/5LEI4MlWhl"},{"s":"PONDS AGE MIR FC FOAM 100G","l":"https://s.shopee.co.id/9fNHETakAl"}]},{"id":"c05","n":"Irma Nurmalasari","u":"irmasahla","paket":"BW","pkg":["Video BW"],"sow":"Video","jadwal":"12–19 Des","items":[{"s":"SUNSILK SHP GLOSSYBLACK POUCH 900ML","l":"https://s.shopee.co.id/40ishrwm7d"},{"s":"DOVE SHP BIOTIN AHL KRG&SHT PCH 900ML","l":"https://s.shopee.co.id/7AfuUJr277"},{"s":"VASELINE GH PROAGE SRM VLTR 200ML","l":"https://s.shopee.co.id/80F3Dadies"},{"s":"DOVE BIPHASE BIOTIN AHL SERUM 77ML","l":"https://s.shopee.co.id/AKcy1P91r0"},{"s":"TRESEMME SHP KS KERATIN SMOOTH 170ML","l":"https://s.shopee.co.id/W92Jn8Q4o"},{"s":"PONDS AGE MIR FC FOAM 100G","l":"https://s.shopee.co.id/40iuULIs9n"},{"s":"TRESEMME KS KERATIN SMOOTH MASK 30GR","l":"https://s.shopee.co.id/3g645mtVC1"}]},{"id":"c06","n":"Ferin","u":"ferinpuspita25","paket":"BW","pkg":["Video BW"],"sow":"Video","jadwal":"12–19 Des","items":[{"s":"SUNSILK SHP GLOSSYBLACK POUCH 900ML","l":"https://s.shopee.co.id/40ishrwm7d"},{"s":"DOVE SHP BIOTIN AHL KRG&SHT PCH 900ML","l":"https://s.shopee.co.id/7AfuUJr277"},{"s":"VASELINE GH PROAGE SRM VLTR 200ML","l":"https://s.shopee.co.id/80F3Dadies"},{"s":"DOVE BIPHASE BIOTIN AHL SERUM 77ML","l":"https://s.shopee.co.id/AKcy1P91r0"},{"s":"TRESEMME SHP KS KERATIN SMOOTH 170ML","l":"https://s.shopee.co.id/W92Jn8Q4o"},{"s":"PONDS AGE MIR FC FOAM 100G","l":"https://s.shopee.co.id/40iuULIs9n"},{"s":"TRESEMME KS KERATIN SMOOTH MASK 30GR","l":"https://s.shopee.co.id/3g645mtVC1"}]},{"id":"c07","n":"Ulya Puspa Dewi","u":"naokikenz","paket":"BW","pkg":["Video BW"],"sow":"Video","jadwal":"12–19 Des","items":[{"s":"SUNSILK SHP GLOSSYBLACK POUCH 900ML","l":"https://s.shopee.co.id/40ishrwm7d"},{"s":"DOVE SHP BIOTIN AHL KRG&SHT PCH 900ML","l":"https://s.shopee.co.id/7AfuUJr277"},{"s":"VASELINE GH PROAGE SRM VLTR 200ML","l":"https://s.shopee.co.id/80F3Dadies"},{"s":"DOVE BIPHASE BIOTIN AHL SERUM 77ML","l":"https://s.shopee.co.id/AKcy1P91r0"},{"s":"TRESEMME SHP KS KERATIN SMOOTH 170ML","l":"https://s.shopee.co.id/W92Jn8Q4o"},{"s":"PONDS AGE MIR FC FOAM 100G","l":"https://s.shopee.co.id/40iuULIs9n"},{"s":"TRESEMME KS KERATIN SMOOTH MASK 30GR","l":"https://s.shopee.co.id/3g645mtVC1"}]},{"id":"c08","n":"ahmadzn","u":"ahmadznd1","paket":"PC","pkg":["Live PC"],"sow":"Live","jadwal":"12 Des","items":[{"s":"LIFEBUOY BW TOTAL 10 POUCH 650G","l":"https://s.shopee.co.id/7pvda5TwrR"},{"s":"LUX BW SCIENCE FREESIA PUMP 470G","l":"https://s.shopee.co.id/AAJYJ86MJU"},{"s":"DOVE SERUM BAR PINK 90G","l":"https://s.shopee.co.id/AAJRRl7Ka5"},{"s":"DOVE SERUM BAR PAMPERING 90G","l":"https://s.shopee.co.id/3LT7JHIoSl"},{"s":"DOVE RADIANCE 500G","l":"https://s.shopee.co.id/A008AgynS0"},{"s":"DOVE REBALANCE 500G","l":"https://s.shopee.co.id/8AYTzTAJzo"},{"s":"PEPSODENT PRO CARE COMPLETE WHITE 140G","l":"https://s.shopee.co.id/4B2LBqC6vA"},{"s":"PEPSODENT ULTRA WHITE FRESH SHINE 90G","l":"https://s.shopee.co.id/5LEIaK2YSJ"},{"s":"CLOSEUP WHITE NOW STAIN CONCL 95G","l":"https://s.shopee.co.id/LpcdSrB1x"},{"s":"CLOSEUP WHITE NOW TEETH POLISHER 95G","l":"https://s.shopee.co.id/3VmePWhejm"},{"s":"DOVE DEO RO TEAL NI+PROCERAMIDE 45ML","l":"https://s.shopee.co.id/AAJYOM7TID"}]},{"id":"c10","n":"Ayunda","u":"ayundainez","paket":"PC","pkg":["Live PC"],"sow":"Live + Video","jadwal":"14 Des","items":[{"s":"LIFEBUOY BW TOTAL 10 POUCH 650G","l":"https://s.shopee.co.id/7pvda5TwrR"},{"s":"LUX BW SCIENCE FREESIA PUMP 470G","l":"https://s.shopee.co.id/AAJYJ86MJU"},{"s":"DOVE SERUM BAR PINK 90G","l":"https://s.shopee.co.id/AAJRRl7Ka5"},{"s":"DOVE SERUM BAR PAMPERING 90G","l":"https://s.shopee.co.id/3LT7JHIoSl"},{"s":"DOVE RADIANCE 500G","l":"https://s.shopee.co.id/A008AgynS0"},{"s":"DOVE REBALANCE 500G","l":"https://s.shopee.co.id/8AYTzTAJzo"},{"s":"DOVE DEO RO TEAL NI+PROCERAMIDE 45ML","l":"https://s.shopee.co.id/AAJYOM7TID"},{"s":"PEPSODENT PRO CARE COMPLETE WHITE 140G","l":"https://s.shopee.co.id/4B2LBqC6vA"},{"s":"PEPSODENT PRO CARE MULTIPROTECT 140G","l":"https://s.shopee.co.id/4B2LBqC6vA"},{"s":"PEPSODENT ULTRA WHITE FRESH SHINE 90G","l":"https://s.shopee.co.id/5LEIaK2YSJ"},{"s":"CLOSEUP WHITE NOW STAIN CONCL 95G","l":"https://s.shopee.co.id/LpcdSrB1x"},{"s":"CLOSEUP WHITE NOW TEETH POLISHER 95G","l":"https://s.shopee.co.id/3VmePWhejm"}]},{"id":"c13","n":"Voni","u":"vonikejora","paket":"PC","pkg":["Video PC"],"sow":"Video","jadwal":"12–19 Des","items":[{"s":"LIFEBUOY BW TOTAL 10 POUCH 650G","l":"https://s.shopee.co.id/7pvda5TwrR"},{"s":"DOVE RADIANCE 500G","l":"https://s.shopee.co.id/A008AgynS0"},{"s":"DOVE DEO RO TEAL NI+PROCERAMIDE 45ML","l":"https://s.shopee.co.id/AAJYOM7TID"},{"s":"PEPSODENT PRO CARE COMPLETE WHITE 140G","l":"https://s.shopee.co.id/4B2LBqC6vA"},{"s":"CLOSEUP WHITE NOW STAIN CONCL 95G","l":"https://s.shopee.co.id/LpcdSrB1x"},{"s":"CLOSEUP WHITE NOW TEETH POLISHER 95G","l":"https://s.shopee.co.id/3VmePWhejm"}]},{"id":"c14","n":"Wulan","u":"wulan_asri","paket":"PC","pkg":["Video PC"],"sow":"Video","jadwal":"12–19 Des","items":[{"s":"LIFEBUOY BW TOTAL 10 POUCH 650G","l":"https://s.shopee.co.id/7pvda5TwrR"},{"s":"DOVE RADIANCE 500G","l":"https://s.shopee.co.id/A008AgynS0"},{"s":"DOVE DEO RO TEAL NI+PROCERAMIDE 45ML","l":"https://s.shopee.co.id/AAJYOM7TID"},{"s":"PEPSODENT PRO CARE COMPLETE WHITE 140G","l":"https://s.shopee.co.id/4B2LBqC6vA"},{"s":"CLOSEUP WHITE NOW STAIN CONCL 95G","l":"https://s.shopee.co.id/LpcdSrB1x"},{"s":"CLOSEUP WHITE NOW TEETH POLISHER 95G","l":"https://s.shopee.co.id/3VmePWhejm"}]},{"id":"c15","n":"Putri","u":"Putttristore","paket":"PC","pkg":["Video PC"],"sow":"Live + Video","jadwal":"12–19 Des","items":[{"s":"LIFEBUOY BW TOTAL 10 POUCH 650G","l":"https://s.shopee.co.id/7pvda5TwrR"},{"s":"DOVE RADIANCE 500G","l":"https://s.shopee.co.id/A008AgynS0"},{"s":"DOVE DEO RO TEAL NI+PROCERAMIDE 45ML","l":"https://s.shopee.co.id/AAJYOM7TID"},{"s":"PEPSODENT PRO CARE COMPLETE WHITE 140G","l":"https://s.shopee.co.id/4B2LBqC6vA"},{"s":"CLOSEUP WHITE NOW STAIN CONCL 95G","l":"https://s.shopee.co.id/LpcdSrB1x"},{"s":"CLOSEUP WHITE NOW TEETH POLISHER 95G","l":"https://s.shopee.co.id/3VmePWhejm"}]}]}</script>
+<script>
+{
+/* Tempel link Google Form bukti tayang di sini, contoh: "https://forms.gle/xxxx" */
+const FORM_URL="";
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const R=JSON.parse($("#rosterData").textContent).creators;let cid=null;
+const meOf=id=>R.find(c=>c.id===id);
+function toast(t){const e=$("#toast");e.textContent=t;e.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>e.hidden=true,2200)}
+async function copy(t){try{await navigator.clipboard.writeText(t);return true}catch(e){const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand("copy")}catch(x){}a.remove();return ok}}
+function renderWho(){const q=$("#q").value.trim().toLowerCase().replace(/^@/,"");const r=R.filter(c=>!q||(c.n+" "+c.u).toLowerCase().includes(q));
+  $("#pickN").textContent=R.length+" creator";
+  $("#who").innerHTML=r.length?r.map(c=>`<button data-id="${esc(c.id)}"><b>${esc(c.n||c.u)}</b><small>@${esc(c.u)} · Paket ${esc(c.paket)} · ${esc(c.sow)}</small></button>`).join(""):'<p class="note">Nama kamu tidak ada? Hubungi tim KOL ya.</p>'}
+function pick(id){const c=meOf(id);if(!c)return;cid=id;try{localStorage.setItem("lk1212",id)}catch(e){}
+  $("#pick").hidden=true;$("#mine").hidden=false;$("#meName").textContent=c.n||("@"+c.u);
+  $("#meTags").innerHTML=[`<b class="hot">Batch 12.12</b>`,`<b>@${esc(c.u)}</b>`,`<b>Paket ${esc(c.paket)}</b>`,`<b>${esc(c.sow)}</b>`,c.jadwal?`<b>Jadwal ${esc(c.jadwal)}</b>`:""].join("");
+  const it=c.items||[];$("#prodN").textContent=it.length+" produk";
+  $("#prods").innerHTML=it.length?it.map((p,i)=>`<li><span>${esc(p.s)}</span><button data-cp="${i}">Salin</button><a href="${esc(p.l)}" target="_blank" rel="noopener">Buka</a></li>`).join(""):'<li><span class="note">Link produk belum ada. Tunggu kabar dari tim ya.</span></li>';
+  $("#copyAll").hidden=!it.length;
+  $("#formBox").hidden=!/^https:\/\//.test(FORM_URL);if(FORM_URL)$("#formBtn").href=FORM_URL;scrollTo(0,0)}
+function unpick(){cid=null;try{localStorage.removeItem("lk1212")}catch(e){}$("#mine").hidden=true;$("#pick").hidden=false;renderWho()}
+$("#q").addEventListener("input",renderWho);
+$("#who").addEventListener("click",e=>{const b=e.target.closest("button[data-id]");if(b)pick(b.dataset.id)});
+$("#change").addEventListener("click",unpick);
+$("#prods").addEventListener("click",async e=>{const b=e.target.closest("button[data-cp]");if(!b)return;const p=meOf(cid).items[+b.dataset.cp];
+  if(await copy(p.l)){b.textContent="Tersalin ✓";setTimeout(()=>b.textContent="Salin",1500)}else toast("Gagal menyalin, tekan lama link-nya")});
+$("#copyAll").addEventListener("click",async()=>{const t=meOf(cid).items.map(p=>p.s+"\n"+p.l).join("\n\n");toast(await copy(t)?"Semua link tersalin":"Gagal menyalin")});
+renderWho();let s=location.hash.slice(1);if(!meOf(s)){try{s=localStorage.getItem("lk1212")}catch(e){s=null}}if(meOf(s))pick(s);
+addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(meOf(h))pick(h)});
+}
+</script>
+</body>
+</html>
