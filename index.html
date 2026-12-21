@@ -121,8 +121,8 @@ td button{border:0;background:none;color:var(--ink);font-weight:600;padding:0;te
 
   <section class="card" id="formBox" hidden>
    <h2>Bukti tayang</h2>
-   <p class="lead">Isi tanggal produk diterima, link bukti tayang, dan screenshot performa after live di form ini.</p>
-   <a class="btn" id="formBtn" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;text-decoration:none">Isi bukti tayang</a>
+   <p class="lead">Isi tanggal produk diterima, link bukti tayang, dan link screenshot performa after live di form ini. Nama kamu sudah otomatis terpilih.</p>
+   <a class="btn" id="formBtn" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;text-decoration:none">Isi form bukti tayang</a>
   </section>
 
  </div>
@@ -133,7 +133,9 @@ td button{border:0;background:none;color:var(--ink);font-weight:600;padding:0;te
 <script>
 {
 /* Tempel link Google Form bukti tayang di sini, contoh: "https://forms.gle/xxxx" */
-const FORM_URL="";
+const FORM_URL="https://docs.google.com/forms/d/e/1FAIpQLSe-VuS0rLqJyQ2HwXc-_ExW0H86FQRWaJ7ePNZuPUoU21su6w/viewform";
+/* Pilihan dropdown "Pilih akun kamu" di form, per creator */
+const FOPT={c01:"@beautyonat · Paket BW",c02:"@mizyanah22 (okka_yella) · Paket BW",c03:"@indahmay612 (Indah) · Paket BW",c04:"@wulan_asri (Wulan) · Paket BW",c05:"@irmasahla (Irma) · Paket BW",c06:"@ferinpuspita25 (Ferin) · Paket BW",c07:"@naokikenz (Ulya) · Paket BW",c08:"@ahmadznd1 (ahmadzn) · Paket PC",c10:"@ayundainez (Ayunda) · Paket PC",c13:"@vonikejora (Voni) · Paket PC",c14:"@wulan_asri (Wulan) · Paket PC",c15:"@Putttristore (Putri) · Paket PC"};
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const R=JSON.parse($("#rosterData").textContent).creators;let cid=null;
@@ -149,7 +151,7 @@ function pick(id){const c=meOf(id);if(!c)return;cid=id;try{localStorage.setItem(
   const it=c.items||[];$("#prodN").textContent=it.length+" produk";
   $("#prods").innerHTML=it.length?it.map((p,i)=>`<li><span>${esc(p.s)}</span><button data-cp="${i}">Salin</button><a href="${esc(p.l)}" target="_blank" rel="noopener">Buka</a></li>`).join(""):'<li><span class="note">Link produk belum ada. Tunggu kabar dari tim ya.</span></li>';
   $("#copyAll").hidden=!it.length;
-  $("#formBox").hidden=!/^https:\/\//.test(FORM_URL);if(FORM_URL)$("#formBtn").href=FORM_URL;scrollTo(0,0)}
+  $("#formBox").hidden=!/^https:\/\//.test(FORM_URL);if(FORM_URL)$("#formBtn").href=FORM_URL+(FOPT[id]?"?usp=pp_url&entry.561555125="+encodeURIComponent(FOPT[id]):"");scrollTo(0,0)}
 function unpick(){cid=null;try{localStorage.removeItem("lk1212")}catch(e){}$("#mine").hidden=true;$("#pick").hidden=false;renderWho()}
 $("#q").addEventListener("input",renderWho);
 $("#who").addEventListener("click",e=>{const b=e.target.closest("button[data-id]");if(b)pick(b.dataset.id)});
